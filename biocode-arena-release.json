@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "21e54633c439d7ca08f7330a264fe4560368d38505ba0fbee056a36fe671f051",
+  "bench": "genecalling",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.175.0",
+    "context": "none",
+    "development_id": "20261212T121034621812_genecalling_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "85afacbe1664fef248f2da72de0c13a94bf044943a97e965fe7837e3e7f4ee21",
+    "mode": "agent",
+    "model": "gpt-5.6-luna",
+    "prompt_sha256": "67cd14141b284e4ea9f63465d32257552331676f20a419fab6f206f7de31f3fe",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "OrfSignal"
+}
